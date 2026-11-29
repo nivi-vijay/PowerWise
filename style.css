@@ -1,0 +1,288 @@
+
+/* =========================================
+   POWERWISE - CHERRY VELVET THEME
+   Bright & Vibrant Edition
+   ========================================= */
+
+:root {
+    --cherry: #8E1238;
+    --raspberry: #D72658;
+    --pink: #FF7895;
+    --cream: #FFF4F2;
+    --gold: #F2C879;
+    --plum: #3D1729;
+    --emerald: #23966B;
+    --soft-pink: #FFE5E9;
+    --border-pink: #F4B6C5;
+}
+
+/* =========================================
+   MAIN APPLICATION
+   ========================================= */
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #FFF4F2 0%,
+        #FFF9F5 55%,
+        #FFE9ED 100%
+    );
+    color: var(--plum);
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1500px;
+}
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #8E1238 0%,
+        #620B2B 65%,
+        #3D071D 100%
+    );
+    border-right: 1px solid #B82D50;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: #FFF8F5;
+}
+
+/* Sidebar brand */
+.brand-area {
+    text-align: center;
+    padding: 35px 5px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.brand-icon {
+    font-size: 45px;
+    margin-bottom: 5px;
+}
+
+.brand-name {
+    color: #FFFFFF;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.brand-caption {
+    color: #FFE5EA;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Navigation heading */
+.nav-label {
+    color: #F8C8D5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+/* Sidebar radio navigation */
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    color: #FFFFFF !important;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Sidebar radio hover */
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    color: var(--gold) !important;
+}
+
+/* Sidebar footer */
+.sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 20px 5px;
+    margin-top: 70px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar-footer strong {
+    color: #FFFFFF;
+}
+
+.footer-icon {
+    font-size: 28px;
+}
+
+/* =========================================
+   MAIN HEADINGS
+   ========================================= */
+
+h1, h2, h3 {
+    color: var(--cherry) !important;
+    font-weight: 750 !important;
+}
+
+p, label {
+    color: var(--plum);
+}
+
+/* =========================================
+   METRIC CARDS
+   ========================================= */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF 0%,
+        #FFE5E9 100%
+    );
+    border: 1px solid var(--border-pink);
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(142, 18, 56, 0.09);
+    transition: 0.25s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(142, 18, 56, 0.14);
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: var(--cherry) !important;
+    font-weight: 800;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #713047 !important;
+    font-weight: 600;
+}
+
+/* Metric delta */
+[data-testid="stMetricDelta"] {
+    font-weight: 600;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.stButton > button {
+    background: linear-gradient(
+        110deg,
+        var(--cherry),
+        var(--raspberry)
+    );
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 650;
+    transition: 0.25s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        110deg,
+        var(--raspberry),
+        var(--pink)
+    );
+    color: #FFFFFF;
+    border: none;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(215, 38, 88, 0.25);
+}
+
+/* =========================================
+   INPUTS AND SELECT BOXES
+   ========================================= */
+
+[data-testid="stSelectbox"] div[data-baseweb="select"] {
+    border-radius: 10px;
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input {
+    border-radius: 10px;
+    border: 1px solid var(--border-pink);
+}
+
+/* =========================================
+   DATAFRAMES AND TABLES
+   ========================================= */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-pink);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* =========================================
+   CHARTS AND CONTAINERS
+   ========================================= */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border-pink) !important;
+    border-radius: 16px;
+}
+
+/* =========================================
+   ALERTS
+   ========================================= */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* =========================================
+   DIVIDERS
+   ========================================= */
+
+hr {
+    border-color: #F1C2CC;
+}
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--raspberry);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--soft-pink);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.powerwise-footer {
+    text-align: center;
+    color: #8E5265;
+    font-size: 13px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-pink);
+    margin-top: 30px;
+}
